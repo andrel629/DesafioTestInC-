@@ -1,0 +1,14 @@
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\bin\Debug\net9.0\Desafio.exe
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\bin\Debug\net9.0\Desafio.deps.json
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\bin\Debug\net9.0\Desafio.runtimeconfig.json
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\bin\Debug\net9.0\Desafio.dll
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\bin\Debug\net9.0\Desafio.pdb
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.AssemblyInfoInputs.cache
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.AssemblyInfo.cs
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.dll
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\refint\Desafio.dll
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.pdb
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\Desafio.genruntimeconfig.cache
+C:\Users\andre\Documents\ProjetosDNet\ProjetoDeTextConseitos\Desafio\obj\Debug\net9.0\ref\Desafio.dll
